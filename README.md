@@ -4,7 +4,9 @@ This project implements graph representations by adjacency List and Matrix, as w
 
 ## Project Structure
 
-- `models/graph.go` — `Graph` interface and implementations `GraphList` and `GraphMatrix`.
+- `models/graph.go` — Defines the base interface of `Graph`.
+- `models/adjacency_list.go` — Implementation of `GraphList`.
+- `models/adjacency_matrix.go` — Implementation of `GraphMatrix`.
 - `models/loader.go` — Reads a graph from a file in the specified format (V A D P + edges).
 - `models/algorithms.go` — BFS, DFS, and Dijkstra algorithms, and the `ReconstructPath` utility.
 - `examples/` — Example graphs for quick testing.
